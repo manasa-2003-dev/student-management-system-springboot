@@ -88,7 +88,7 @@ Table: `student`
 
 ## Developer
 
-Padilam Tharun
+Manasa Sirangi
 
 ## Project Status
 
