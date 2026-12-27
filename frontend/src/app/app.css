@@ -1,0 +1,23 @@
+main {
+  padding: 10px 25px 30px;
+}
+.app-wrapper {
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.app-header {
+  background: #1e3a8a;
+  color: white;
+  padding: 25px 35px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.app-header p {
+  margin-bottom: 0;
+  color: #dbeafe;
+}
